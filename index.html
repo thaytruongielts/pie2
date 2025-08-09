@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện Tập IELTS Writing Task 1 (Pie Chart) - Bộ 2</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 80%;
+            max-width: 800px;
+            text-align: center;
+        }
+        .slide {
+            display: none;
+        }
+        .slide.active {
+            display: block;
+        }
+        h2 {
+            color: #333;
+        }
+        .image-container {
+            margin-bottom: 20px;
+        }
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        .question {
+            font-size: 1.2em;
+            margin-bottom: 15px;
+            color: #555;
+        }
+        textarea {
+            width: 90%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            resize: vertical;
+            min-height: 80px;
+        }
+        .controls {
+            margin-top: 20px;
+        }
+        .controls button {
+            padding: 10px 20px;
+            border: none;
+            background-color: #007BFF;
+            color: #fff;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1em;
+            margin: 0 5px;
+        }
+        .controls button:hover {
+            background-color: #0056b3;
+        }
+        .answer-container {
+            margin-top: 20px;
+            text-align: left;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: #f9f9f9;
+            display: none;
+        }
+        .correct-answer {
+            color: #28a745;
+            font-weight: bold;
+        }
+        #slide-counter {
+            margin-top: 10px;
+            font-size: 0.9em;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Luyện Tập IELTS Writing Task 1 (Pie Chart)</h2>
+    <div id="slides-container">
+        <div class="slide active" data-slide-id="1">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+1" alt="Biểu đồ 1">
+            </div>
+            <div class="question">Sử dụng một từ đồng nghĩa với "illustrate" để mở đầu câu giới thiệu.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">The pie chart shows/depicts/presents...</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="2">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+2" alt="Biểu đồ 2">
+            </div>
+            <div class="question">Sử dụng "twice as large as" để so sánh hai thành phần.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">The proportion of A was twice as large as that of B.</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="3">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+3" alt="Biểu đồ 3">
+            </div>
+            <div class="question">Viết một câu so sánh A với B sử dụng cụm "three times more than".</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">A accounted for three times more than B.</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="4">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+4" alt="Biểu đồ 4">
+            </div>
+            <div class="question">Sử dụng một từ khác thay thế cho "proportion" trong câu "The proportion of A was...".</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">The share/percentage/figure for A was...</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="5">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+5" alt="Biểu đồ 5">
+            </div>
+            <div class="question">Viết câu tổng quan cho thấy thành phần nào chiếm ưu thế nhất.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">Overall, it is clear that X was the dominant factor/category.</p>
+            </div>
+        </div>
+        
+        <div class="slide" data-slide-id="6">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+6" alt="Biểu đồ 6">
+            </div>
+            <div class="question">Viết một câu sử dụng mệnh đề quan hệ để mô tả thành phần có số liệu cao nhất.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">Category A, which represented the highest figure, accounted for 40%.</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="7">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+7" alt="Biểu đồ 7">
+            </div>
+            <div class="question">Sử dụng cụm từ "following by" để so sánh hai thành phần liên tiếp.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">The largest share was A (30%), followed by B (25%).</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="8">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+8" alt="Biểu đồ 8">
+            </div>
+            <div class="question">Diễn đạt ý "một phần tư" bằng một cách khác ngoài "a quarter".</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">The figure stood at 25%./One-fourth of the total...</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="9">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+9" alt="Biểu đồ 9">
+            </div>
+            <div class="question">Sử dụng "roughly" để mô tả số liệu gần đúng.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">Approximately 33% (roughly a third) of the total was...</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="10">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+10" alt="Biểu đồ 10">
+            </div>
+            <div class="question">Viết câu so sánh sự thay đổi của một thành phần giữa hai năm.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">The percentage of A saw a slight increase from 20% in 2000 to 22% in 2010.</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="11">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+11" alt="Biểu đồ 11">
+            </div>
+            <div class="question">Viết một câu so sánh sự khác biệt lớn nhất giữa hai thành phần.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">There was a significant difference between A and B, with figures standing at X% and Y% respectively.</p>
+            </div>
+        </div>
+        
+        <div class="slide" data-slide-id="12">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+12" alt="Biểu đồ 12">
+            </div>
+            <div class="question">Sử dụng từ "constitute" để diễn tả một thành phần chiếm bao nhiêu phần trăm.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">Category A constituted 35% of the total.</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="13">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+13" alt="Biểu đồ 13">
+            </div>
+            <div class="question">Sử dụng từ "while" để so sánh hai số liệu.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">A stood at 40%, while B was only 10%.</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="14">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+14" alt="Biểu đồ 14">
+            </div>
+            <div class="question">Sử dụng "accounted for" để mô tả số liệu.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">The consumption of electricity accounted for 25% of the total.</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="15">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+15" alt="Biểu đồ 15">
+            </div>
+            <div class="question">Sử dụng "made up" để mô tả số liệu.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">A made up 30% of the total figure.</p>
+            </div>
+        </div>
+        
+        <div class="slide" data-slide-id="16">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+16" alt="Biểu đồ 16">
+            </div>
+            <div class="question">Sử dụng "respective" để mô tả các số liệu tương ứng.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">A and B stood at 20% and 15% respectively.</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="17">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+17" alt="Biểu đồ 17">
+            </div>
+            <div class="question">Sử dụng cụm "by far" để nhấn mạnh thành phần lớn nhất.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">A was by far the most dominant category.</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="18">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+18" alt="Biểu đồ 18">
+            </div>
+            <div class="question">Viết một câu sử dụng "just under" để mô tả một số liệu.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">The figure for A was just under 30%.</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="19">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+19" alt="Biểu đồ 19">
+            </div>
+            <div class="question">Sử dụng "marginally lower than" để so sánh hai số liệu.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">A was marginally lower than B.</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="20">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+20" alt="Biểu đồ 20">
+            </div>
+            <div class="question">Viết câu tổng quan cho thấy có sự phân bố không đồng đều.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">Overall, it is evident that the distribution was highly uneven.</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="21">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+21" alt="Biểu đồ 21">
+            </div>
+            <div class="question">Sử dụng "a mere" để nhấn mạnh một con số nhỏ.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">The category C accounted for a mere 5%.</p>
+            </div>
+        </div>
+        
+        <div class="slide" data-slide-id="22">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+22" alt="Biểu đồ 22">
+            </div>
+            <div class="question">Viết câu gộp các thành phần nhỏ lại.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">The remaining categories (C, D, and E) together made up a third of the total.</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="23">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+23" alt="Biểu đồ 23">
+            </div>
+            <div class="question">Sử dụng "share" thay cho "proportion".</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">The share of A was 40%.</p>
+            </div>
+        </div>
+        
+        <div class="slide" data-slide-id="24">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+24" alt="Biểu đồ 24">
+            </div>
+            <div class="question">Viết câu so sánh hai thành phần bằng "in stark contrast".</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">In stark contrast to A's 50%, B only accounted for 5%.</p>
+            </div>
+        </div>
+
+        <div class="slide" data-slide-id="25">
+            <div class="image-container">
+                <img src="https://via.placeholder.com/600x400.png?text=Biểu+đồ+25" alt="Biểu đồ 25">
+            </div>
+            <div class="question">Viết câu tổng kết bằng cách tóm tắt hai điểm chính.</div>
+            <textarea placeholder="Viết câu trả lời của bạn tại đây..."></textarea>
+            <div class="answer-container">
+                <p><strong>Đáp án:</strong></p>
+                <p class="correct-answer">In summary, while A dominated the chart, the remaining categories were significantly smaller.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="slide-counter">1/25</div>
+    
+    <div class="controls">
+        <button id="prevBtn">Quay lại</button>
+        <button id="submitBtn">Nộp bài</button>
+        <button id="nextBtn">Tiếp tục</button>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const submitBtn = document.getElementById('submitBtn');
+        const slideCounter = document.getElementById('slide-counter');
+        let currentSlide = 0;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.remove('active');
+                if (i === index) {
+                    slide.classList.add('active');
+                }
+            });
+            slideCounter.textContent = `${index + 1}/${slides.length}`;
+            
+            const activeSlide = slides[index];
+            const answerContainer = activeSlide.querySelector('.answer-container');
+            answerContainer.style.display = 'none';
+            
+            if (activeSlide.dataset.submitted !== 'true') {
+                nextBtn.style.display = 'none';
+                submitBtn.style.display = 'inline-block';
+            } else {
+                nextBtn.style.display = 'inline-block';
+                submitBtn.style.display = 'none';
+            }
+        }
+
+        prevBtn.addEventListener('click', function() {
+            if (currentSlide > 0) {
+                currentSlide--;
+                showSlide(currentSlide);
+            }
+        });
+
+        nextBtn.addEventListener('click', function() {
+            if (currentSlide < slides.length - 1) {
+                currentSlide++;
+                showSlide(currentSlide);
+            }
+        });
+
+        submitBtn.addEventListener('click', function() {
+            const activeSlide = slides[currentSlide];
+            const answerContainer = activeSlide.querySelector('.answer-container');
+            
+            answerContainer.style.display = 'block';
+            
+            activeSlide.dataset.submitted = 'true';
+            
+            nextBtn.style.display = 'inline-block';
+            submitBtn.style.display = 'none';
+        });
+
+        showSlide(currentSlide);
+    });
+</script>
+
+</body>
+</html>
